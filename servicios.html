@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilo.css">
+    <title>ClipOffice</title>
+</head>
+<body>
+    <header>
+        <div><img src="logo.png" alt="">
+        <h1>CliPofice</h1></div>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="servicios.html">Servicios</a>
+            <a href="empleados.html">Empleados</a>
+            <a href="Clientes.html">Clientes</a>
+            <a href="Compras.html">Compras</a>
+        </nav>
+    </header><hr>
+    <div class="productos_1">
+        <div>
+            <h1>Proyector Epson x49</h1>
+            <h2>Q5,999.00</h2>
+            <h5>★ 4.5 (433 calificaciones)</h5>
+            <img src="https://www.officedepot.com.gt/medias/41604.jpg-300ftw?context=bWFzdGVyfHJvb3R8MTk1ODZ8aW1hZ2UvanBlZ3xhR1E0TDJnM05DOHhNakU0TmpRNE5qZ3dNRFF4TkM4ME1UWXdOQzVxY0dkZk16QXdablIzfDM3ZWYwYzhjMzRjOWFjYzM3NGJmOTEyODQ0ZDMyZjVlOTUwNGVhZmZlYzg5MTRjZGE5NGU0ZTZjOWVmOTliOGQ" width="150px"><br>
+        </div>
+        <div>
+            <h1>Proyector Spectra YG430</h1>
+            <h2>Q1,349.00</h2>
+            <h5>★ 4.1 (4546 calificaciones)</h5>
+            <img src="https://www.officedepot.com.gt/medias/39422.jpg-300ftw?context=bWFzdGVyfHJvb3R8MzQwMXxpbWFnZS9qcGVnfGFEUTRMMmhrTmk4eE1EVXdOemcwT0RVNE1URTFNQzh6T1RReU1pNXFjR2RmTXpBd1puUjN8MWI4OTFiNWMxZDJkZWZjOGU0MDE3YTU0ZGZhZTNhMGYzMzNlYmU5YjBjMmIwMTZkOWY2ZDIyNzlkMmUxMmZhZA" width="150px"><br>
+        </div>
+        <div>
+            <h1>Victus GAming 15-FB</h1>
+            <h2>Q9996.00</h2>
+            <h5>★ 4.7 (3054 calificaciones)</h5>
+            <img src="https://backoffice.max.com.gt/media/catalog/product/a/1/a14lnla_2.jpg" width="150px"><br>
+        </div>
+        <div>
+            <h1>Victus 18-FA</h1>
+            <h2>Q8499.99</h2>
+            <h5>★ 4.9 (867 calificaciones)</h5>
+            <img src="https://backoffice.max.com.gt/media/catalog/product/a/1/a14ldla_2imagenprincipalsintexto_b.jpg" width="150px"><br>
+        </div>
+    </div>
+
+    <div>
+        <h1 align="center">Agrega un producto:</h1>
+        <form id="formProducto">
+            <input type="text" id="nombre" placeholder="Nombre del producto" required>
+            <input type="number" name="" id="precio" placeholder="precio (Q)" required>
+            <input type="text" id="imagen" placeholder="URL de la imagen del producto" required>
+            <button type="submit">Agregar Producto</button>
+        </form>
+        <div id="catalogo" class="productos_1"></div>
+        <script src="servicios.js"></script>
+    </div>
+</body>
+</html>

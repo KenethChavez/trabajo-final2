@@ -1,0 +1,105 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.formulario {
+    max-width: 400px;
+    margin: 0 auto 40px;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.formulario input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+.formulario button {
+    width: 100%;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.formulario button:hover {
+    background-color: #0056b3;
+}
+
+#datos {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.datos {
+    background-color: #ffffff;
+    margin-bottom: 20px;
+    padding: 15px 20px;
+    border-left: 5px solid #007bff;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.datos h2 {
+    margin: 0 0 10px 0;
+    font-size: 20px;
+    color: #007bff;
+}
+
+.datos p {
+    margin: 5px 0;
+    font-size: 16px;
+}
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+  }
+  header div {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  header div img {
+    width: 50px;
+    height: auto;
+  }
+  header div h1 {
+    font-size: 1.5rem;
+  }
+  header nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  header nav a {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+  }
+  header nav a:hover {
+    color: #dbb4ad;
+  }
+  header hr{
+    border: color white 1px solid;
+  }

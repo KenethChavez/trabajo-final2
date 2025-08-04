@@ -1,0 +1,177 @@
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  }
+header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    div{
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        img{
+            width: 50px;
+            height: auto;
+        }
+        h1{
+            font-size: 1.5rem;
+        }
+    }
+    nav{
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+        a{
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+            &:hover{
+                color: #dbb4ad; // Tomato color on hover
+            }
+        }
+    }
+}
+.contenedor-info{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    img{
+        width: 30%;
+        max-width: 600px;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        margin: 20px 0;
+        transition: transform 0.3s ease-in-out;
+    }
+    img:hover{
+        transform: scale(0.98);
+    }
+    p{
+        padding: 50px;
+        font-size: 1.5rem;
+        width: 30%;
+        text-align: justify;
+    }
+
+}
+.contenedor-info2{
+    padding: 20px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    gap: 5%;
+    h2{
+        font-size: 2rem;
+    }
+}
+.contenedor-info3{
+    width: 100%;
+    gap: 15px;
+    padding: 20px;
+    display: flex;
+    img{
+        width: 45%;
+    }
+    div{
+        padding: 20px;
+        width: 31%;
+        height: 400px;
+        border: 1px solid #66bdf0;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        background-color: #66bdf018;
+        transition: transform 0.3s ease-in-out;
+        &:hover{
+            transform: scale(0.98);
+        }
+        p{
+            font-size: 1rem;
+            text-align: justify;
+        }
+        h1{
+            text-align: center;
+        }
+    }
+}
+.productos_1{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 3%;
+    padding: 20px;
+    div{
+        box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.1);
+        border-radius: 10px;
+        padding: 20px;
+        transition: box-shadow 0.3s ease-in-out;
+    }
+    div:hover{
+        box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.2);
+    }
+    img{
+        width: 250px;
+        height: 250px;
+        transition: transform 0.3s ease-in-out;
+    }
+    img:hover{
+        transform: scale(0.96);
+    }
+    select{
+        width: 80%;
+        border: 1px solid #d0eaf8;
+        box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.164);
+    }
+}
+.total-de-compra{
+    display: flex;
+    gap: 30px;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+    button{
+        width: 20%;
+        padding: 10px;
+        background-color: #66bdf0;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        font-size: 1.2rem;
+        transition: background-color 0.3s ease-in-out;
+    }
+    button:hover{
+        background-color: #dbb4ad;
+    }
+    div{
+        width: 20%;
+        height: 25px;
+        padding: 10px;
+        background-color: #66bdf0;
+        color: white;
+        border-radius: 5px;
+        font-size: 1.2rem;
+        text-align: center;
+    }
+}
+.redes-sociales {
+    margin-top: 10px;
+}
+
+.redes-sociales a {
+    margin: 0 10px;
+    color: #000;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.redes-sociales a:hover {
+    color: #007bff;
+}
+footer {
+    background-color: #f8f9fa;
+    padding: 20px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #6c757d;
+}

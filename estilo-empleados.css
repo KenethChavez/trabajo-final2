@@ -1,0 +1,105 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(145deg, #0f172a, #1e293b); /* azul oscuro */
+    color: #fff;
+}
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+  }
+  header div {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  header div img {
+    width: 50px;
+    height: auto;
+  }
+  header div h1 {
+    font-size: 1.5rem;
+  }
+  header nav {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  header nav a {
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+  }
+  header nav a:hover {
+    color: #dbb4ad;
+  }
+  header hr{
+    border: color white 1px solid;
+  }
+  .contenedor-empleados {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 20px;
+  }
+  .contenedor-empleados div{
+    background: rgba(255, 255, 255, 0.05); 
+    backdrop-filter: blur(10px);
+    border-radius: 12px;
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 0 15px rgba(0, 200, 255, 0.2); 
+    color: #fff;
+    transition: 0.3s;
+  }
+  .contenedor-empleados div:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(0, 200, 255, 0.4); 
+  }
+  .contenedor-empleados img{
+    transition: transform 0.3s ease-in-out;
+    height: 200px;
+  }
+    .contenedor-empleados img:hover {
+        transform: scale(1.06);
+    }
+  .contenedor-empleados h3, p{
+    text-align: center;
+  }
+  .informacion_basica{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.1); 
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0, 200, 255, 0.2); 
+    color: #fff;
+    transition: 0.3s;
+  }
+  footer {
+    background-color: #053a708a;
+    padding: 20px;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #6c757d;
+}
+.redes-sociales {
+    margin-top: 10px;
+}
+
+.redes-sociales a {
+    margin: 0 10px;
+    color: #7c7c7c;
+    font-size: 20px;
+    text-decoration: none;
+}
+
+.redes-sociales a:hover {
+    color: #ffffff;
+}

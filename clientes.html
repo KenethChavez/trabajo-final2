@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="clientes.css">
+    <title>ClipOffice</title>
+</head>
+<body>
+    <header>
+        <div><img src="logo.png" alt="">
+        <h1>CliPofice</h1></div>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="servicios.html">Servicios</a>
+            <a href="empleados.html">Empleados</a>
+            <a href="Clientes.html">Clientes</a>
+            <a href="Compras.html">Compras</a>
+        </nav>
+    </header><hr>
+    <h1>Comentarios:</h1>
+    <form id="formDatos" class="formulario">
+        <input type="text" id="nombre" placeholder="Nombre" required><br>
+        <input type="text" id="apellido" placeholder="Apellido" required><br>
+        <input type="text" id="correo" placeholder="Correo" required><br>
+        <input type="text" id="comentario" placeholder="Comentario" required><br>
+        <button type="submit">Enviar información</button>
+    </form>
+    <div id="datos"></div>
+    <script src="ingreso-datos.js"></script>
+</body>
+</html>
